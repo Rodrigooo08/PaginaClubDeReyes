@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiénes Somos · Club Atlético Villa Jardín de Reyes (CAVJR)</title>
+  <meta name="description" content="Conocé la historia, simbología oficial, paleta cromática y comisión directiva del Club Atlético Villa Jardín de Reyes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
+            body: ['Barlow', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
+
+  <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Escudo Oficial -->
+  <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
+    <defs>
+      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
+      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
+    </defs>
+    <symbol id="escudo" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
+      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
+      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
+      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
+      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
+      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
+        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
+      </text>
+      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
+        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
+      </text>
+      <g transform="translate(50, 51) scale(0.88, 1.32)">
+        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
+      </g>
+      <g transform="translate(50, 76.5)" fill="#08543C">
+        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
+        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
+        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- NAVBAR -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-club-dark/95 text-white backdrop-blur-md">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="index.html" class="group flex items-center gap-3">
+        <svg class="h-11 w-11 sm:h-12 sm:w-12 transition-transform group-hover:scale-105"><use href="#escudo" /></svg>
+        <span class="font-display text-lg font-extrabold uppercase leading-none tracking-wide sm:text-xl">
+          Villa Jardín<br><span class="text-sm font-semibold tracking-widest text-white/75">de Reyes</span>
+        </span>
+      </a>
+      <ul class="hidden items-center gap-7 text-sm font-semibold tracking-wide lg:flex">
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="index.html">Inicio</a></li>
+        <li><a class="nav-link active text-white" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="noticias.html">Noticias</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="actividades.html">Actividades</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html" class="rounded-full bg-white px-6 py-2.5 font-display text-base font-extrabold uppercase tracking-wider text-club shadow-md transition hover:bg-club-soft">Sumate</a></li>
+      </ul>
+      <button id="burger" type="button" class="rounded-xl border border-white/15 bg-white/5 p-2.5 text-white lg:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path id="ico" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </nav>
+    <div id="menu" class="hidden border-t border-white/10 bg-club-dark lg:hidden">
+      <ul class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-5 sm:px-6">
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="index.html">Inicio</a></li>
+        <li><a class="block rounded-xl bg-white/10 px-4 py-3 font-bold text-white" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="noticias.html">Noticias</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="actividades.html">Actividades</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- CABECERA EDITORIAL INTERNA -->
+    <section class="page-header-bg relative overflow-hidden pb-16 pt-32 text-white sm:pb-20 sm:pt-36">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div class="lg:col-span-8">
+          <nav aria-label="Breadcrumb" class="hero-stagger mb-4 text-xs font-bold uppercase tracking-widest text-club-accent">
+            <a href="index.html" class="hover:underline">Inicio</a> / <span class="text-white/80">Quiénes Somos</span>
+          </nav>
+          <h1 class="hero-stagger font-display text-5xl font-black uppercase leading-[0.95] sm:text-6xl lg:text-7xl">
+            Nuestra Identidad,<br><span class="text-gradient-sport">Nuestra Historia</span>
+          </h1>
+          <p class="hero-stagger mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+            Una institución deportiva nacida del encuentro vecinal en Villa Jardín de Reyes, construida sobre valores de esfuerzo colectivo, pertenencia y formación integral.
+          </p>
+        </div>
+        <div class="hero-stagger flex justify-center lg:col-span-4 lg:justify-end">
+          <div class="rounded-full border-4 border-white/15 bg-white/5 p-5 shadow-2xl backdrop-blur-sm">
+            <svg class="h-36 w-36 sm:h-44 sm:w-44" role="img" aria-label="Escudo Oficial CAVJR"><use href="#escudo" /></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANATOMÍA DE NUESTRO ESCUDO (SEGÚN FICHA TÉCNICA) -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="reveal-up max-w-3xl">
+        <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Identidad Visual Oficial</p>
+        <h2 class="mt-1 font-display text-4xl font-black uppercase leading-none text-club-dark sm:text-5xl">
+          Significado de nuestros símbolos
+        </h2>
+        <p class="mt-4 text-base text-club-dark/80 sm:text-lg">
+          Cada elemento de nuestro emblema institucional responde a una construcción pensada para representar el espíritu del club dentro y fuera de la cancha.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <article class="sport-card reveal-card rounded-3xl border border-club/15 bg-white p-7 shadow-sm">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-club font-display text-2xl font-black text-white">01</span>
+          <h3 class="mt-5 font-display text-2xl font-black uppercase text-club">Estructura Circular Concéntrica</h3>
+          <p class="mt-2 leading-relaxed text-club-dark/75">
+            El anillo exterior con la denominación institucional y el campo central simbolizan <strong>unidad, continuidad y estabilidad</strong> a lo largo del tiempo.
+          </p>
+        </article>
+
+        <article class="sport-card reveal-card rounded-3xl border border-club/15 bg-white p-7 shadow-sm">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-club font-display text-2xl font-black text-white">02</span>
+          <h3 class="mt-5 font-display text-2xl font-black uppercase text-club">Monograma CAVJR &amp; Trébol</h3>
+          <p class="mt-2 leading-relaxed text-club-dark/75">
+            El monograma compacto consolida nuestras siglas, acompañado en su base por el <strong>trébol de cuatro hojas</strong>: buena fortuna, pertenencia y unión.
+          </p>
+        </article>
+
+        <article class="sport-card reveal-card rounded-3xl border border-club/15 bg-white p-7 shadow-sm">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-club font-display text-2xl font-black text-white">03</span>
+          <h3 class="mt-5 font-display text-2xl font-black uppercase text-club">Sistema Bicromático</h3>
+          <p class="mt-2 leading-relaxed text-club-dark/75">
+            <strong>Verde Institucional (#08543C)</strong> y <strong>Blanco (#FFFFFF)</strong>. Alto contraste deportivo que nos vincula con el crecimiento, la esperanza y el paisaje de Reyes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LÍNEA DE TIEMPO E HISTORIA DEL CLUB -->
+    <section class="bg-club-soft py-16 sm:py-24">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div class="reveal-up lg:col-span-5">
+          <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Trayectoria</p>
+          <h2 class="mt-1 font-display text-4xl font-black uppercase leading-none text-club-dark sm:text-5xl">
+            Un punto de encuentro para todo Reyes
+          </h2>
+          <p class="mt-5 leading-relaxed text-club-dark/80">
+            Desde nuestros primeros entrenamientos barriales hasta la consolidación de múltiples disciplinas, el club cumple un rol social y deportivo fundamental en la comunidad.
+          </p>
+          <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&q=75" alt="Equipo juvenil reunido" loading="lazy" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover shadow-xl">
+        </div>
+
+        <div class="timeline-line space-y-8 pl-2 lg:col-span-7">
+          <div class="reveal-card relative pl-12">
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">I</span>
+            <div class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-2xl font-black uppercase text-club">Los primeros pasos en el barrio</h3>
+              <p class="mt-2 text-club-dark/75">Familias y deportistas de Villa Jardín de Reyes se organizan para crear un espacio propio de contención, recreación y competencia sana.</p>
+            </div>
+          </div>
+
+          <div class="reveal-card relative pl-12">
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">II</span>
+            <div class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-2xl font-black uppercase text-club">Crecimiento de las divisiones formativas</h3>
+              <p class="mt-2 text-club-dark/75">Se incorporan categorías infantiles, juveniles y la escuelita de iniciación deportiva para niños y niñas desde los 4 años.</p>
+            </div>
+          </div>
+
+          <div class="reveal-card relative pl-12">
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">III</span>
+            <div class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-2xl font-black uppercase text-club">Apertura polideportiva e identidad renovada</h3>
+              <p class="mt-2 text-club-dark/75">Con la suma de vóley, básquet y la estandarización de nuestra identidad visual oficial, el CAVJR proyecta nuevas metas institucionales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMISIÓN DIRECTIVA (BLOQUE EDITABLE) -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="reveal-up text-center">
+        <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Conducción Institucional</p>
+        <h2 class="mt-1 font-display text-4xl font-black uppercase text-club-dark sm:text-5xl">Comisión Directiva</h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-club-dark/70">Autoridades que trabajan ad honorem por el crecimiento diario del club (completar con nombres actuales).</p>
+      </div>
+
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Presidencia</span>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Presidente/a</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+        </div>
+        <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Vicepresidencia</span>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Vicepresidente/a</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+        </div>
+        <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Secretaría</span>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Secretario/a General</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+        </div>
+        <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Tesorería</span>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Tesorero/a</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-club-dark pb-24 pt-14 text-white/80 sm:pb-14">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
+      <div class="flex items-center gap-4">
+        <svg class="h-16 w-16 shrink-0"><use href="#escudo" /></svg>
+        <div>
+          <p class="font-display text-xl font-black uppercase leading-tight text-white">Club Atlético<br>Villa Jardín de Reyes</p>
+          <p class="mt-1 text-xs font-semibold uppercase tracking-widest text-club-accent">Identidad · Tradición · Unión</p>
+        </div>
+      </div>
+      <ul class="space-y-2 text-sm font-medium">
+        <li><a class="transition hover:text-white" href="index.html">Inicio</a></li>
+        <li><a class="transition hover:text-white" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="transition hover:text-white" href="noticias.html">Noticias</a></li>
+        <li><a class="transition hover:text-white" href="actividades.html">Actividades</a></li>
+        <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
+      </ul>
+      <div class="text-sm leading-relaxed">
+        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
+        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+      </div>
+    </div>
+    <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
+      © <span id="y"></span> Club Atlético Villa Jardín de Reyes · CAVJR · Todos los derechos reservados
+    </p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

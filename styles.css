@@ -1,0 +1,234 @@
+/* ==========================================================================
+   CLUB ATLÉTICO VILLA JARDÍN DE REYES (CAVJR) - HOJA DE ESTILOS MULTIPÁGINA
+   Sistema Bicromático Oficial: Verde Institucional #08543C / Blanco #FFFFFF
+   ========================================================================== */
+
+:root {
+  --cavjr-green: #08543C;
+  --cavjr-green-dark: #042E20;
+  --cavjr-green-mid: #127354;
+  --cavjr-accent: #18A879;
+  --cavjr-white: #FFFFFF;
+  --cavjr-soft: #E7F1ED;
+  --cavjr-bg: #F4F6F5;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Barlow', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+/* Barra de progreso superior */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--cavjr-accent), #34D399, var(--cavjr-white));
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: 60;
+  pointer-events: none;
+  box-shadow: 0 0 10px rgba(24, 168, 121, 0.65);
+}
+
+/* Fondos y degradados deportivos */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(4, 46, 32, 0.96) 0%,
+    rgba(8, 84, 60, 0.89) 55%,
+    rgba(4, 46, 32, 0.95) 100%
+  );
+}
+
+.page-header-bg {
+  background: radial-gradient(circle at 85% 20%, rgba(24, 168, 121, 0.22) 0%, transparent 45%),
+              linear-gradient(135deg, var(--cavjr-green-dark) 0%, var(--cavjr-green) 100%);
+}
+
+.hero-parallax-bg {
+  will-change: transform;
+}
+
+.text-gradient-sport {
+  background: linear-gradient(180deg, #FFFFFF 20%, #B8E3D4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism */
+.glass-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.glass-btn:hover {
+  background: var(--cavjr-white);
+  color: var(--cavjr-green);
+  border-color: var(--cavjr-white);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.glass-panel:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Tarjetas interactivas con elevación y destello de borde */
+.sport-card {
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease;
+}
+
+.sport-card::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--cavjr-green), var(--cavjr-accent), var(--cavjr-green));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.sport-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px -10px rgba(8, 84, 60, 0.22),
+              0 0 18px rgba(24, 168, 121, 0.18);
+}
+
+.sport-card:hover::after {
+  opacity: 1;
+}
+
+/* Navegación activa y subrayado */
+.nav-link {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--cavjr-accent);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-link.active {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+/* Botones de filtro (Noticias y Actividades) */
+.filter-btn {
+  transition: all 0.25s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--cavjr-green);
+  color: var(--cavjr-white);
+  border-color: var(--cavjr-green);
+  box-shadow: 0 8px 20px -6px rgba(8, 84, 60, 0.45);
+}
+
+/* Línea de tiempo (Quiénes Somos) */
+.timeline-line {
+  position: relative;
+}
+
+.timeline-line::before {
+  content: '';
+  position: absolute;
+  left: 19px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  background: linear-gradient(180deg, var(--cavjr-green), var(--cavjr-accent));
+  border-radius: 99px;
+}
+
+/* Facebook Page Plugin & Google Form */
+.fb-wrapper,
+#fb-container,
+.fb-page,
+.fb-page span,
+.fb-page iframe {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.form-embed-container {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+}
+
+.google-form-iframe {
+  width: 100%;
+  height: 820px;
+  overflow: hidden;
+}
+
+@media (max-width: 480px) {
+  .form-embed-container {
+    min-height: 860px;
+  }
+
+  .google-form-iframe {
+    height: 920px;
+  }
+
+  h1 {
+    word-break: break-word;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .sport-card,
+  .glass-panel {
+    transition: none;
+  }
+}

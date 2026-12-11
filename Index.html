@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Atlético Villa Jardín de Reyes · CAVJR</title>
+  <meta name="description" content="Sitio oficial del Club Atlético Villa Jardín de Reyes (CAVJR). Identidad, tradición, unión.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
+            body: ['Barlow', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
+
+  <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Escudo Institucional Oficial CAVJR -->
+  <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
+    <defs>
+      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
+      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
+    </defs>
+    <symbol id="escudo" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
+      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
+      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
+      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
+      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
+      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
+        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
+      </text>
+      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
+        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
+      </text>
+      <g transform="translate(50, 51) scale(0.88, 1.32)">
+        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
+      </g>
+      <g transform="translate(50, 76.5)" fill="#08543C">
+        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
+        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
+        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- NAVBAR MULTIPÁGINA -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-club-dark/95 text-white backdrop-blur-md">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Navegación principal">
+      <a href="index.html" class="group flex items-center gap-3">
+        <div class="rounded-full p-0.5 transition-transform duration-300 group-hover:scale-105">
+          <svg class="h-11 w-11 sm:h-12 sm:w-12" role="img" aria-label="Escudo CAVJR"><use href="#escudo" /></svg>
+        </div>
+        <span class="font-display text-lg font-extrabold uppercase leading-none tracking-wide sm:text-xl">
+          Villa Jardín<br><span class="text-sm font-semibold tracking-widest text-white/75">de Reyes</span>
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-7 text-sm font-semibold tracking-wide lg:flex">
+        <li><a class="nav-link active text-white" href="index.html">Inicio</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="noticias.html">Noticias</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="actividades.html">Actividades</a></li>
+        <li><a class="nav-link text-white/85 transition hover:text-white" href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="contacto.html" class="rounded-full bg-white px-6 py-2.5 font-display text-base font-extrabold uppercase tracking-wider text-club shadow-md transition hover:-translate-y-0.5 hover:bg-club-soft">
+            Sumate
+          </a>
+        </li>
+      </ul>
+
+      <button id="burger" type="button" class="rounded-xl border border-white/15 bg-white/5 p-2.5 text-white transition hover:bg-white/15 lg:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path id="ico" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <div id="menu" class="hidden border-t border-white/10 bg-club-dark lg:hidden">
+      <ul class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-5 sm:px-6">
+        <li><a class="block rounded-xl bg-white/10 px-4 py-3 font-bold text-white" href="index.html">Inicio</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="noticias.html">Noticias</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="actividades.html">Actividades</a></li>
+        <li><a class="block rounded-xl px-4 py-3 font-medium text-white/90 hover:bg-white/10" href="contacto.html">Contacto</a></li>
+        <li class="pt-2"><a href="contacto.html" class="block rounded-full bg-white px-4 py-3.5 text-center font-display text-lg font-extrabold uppercase tracking-wider text-club">Sumate al Club</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PORTADA HERO -->
+    <section id="inicio" class="relative flex min-h-[100svh] items-center overflow-hidden bg-club-dark pt-20">
+      <div id="hero-bg" class="hero-parallax-bg absolute -inset-y-16 inset-x-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1920&q=75')"></div>
+      <div class="hero-overlay absolute inset-0"></div>
+      <div class="pointer-events-none absolute -right-32 top-1/4 hidden h-[520px] w-[520px] rounded-full border border-white/10 md:block"></div>
+
+      <div class="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div class="hero-stagger inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
+          <span class="h-2 w-2 rounded-full bg-club-accent"></span>
+          <span class="text-xs font-bold uppercase tracking-widest text-white sm:text-sm">Club Atlético Villa Jardín de Reyes</span>
+        </div>
+
+        <h1 class="hero-stagger mt-5 font-display text-5xl font-black uppercase leading-[0.92] tracking-tight text-white sm:text-7xl lg:text-8xl xl:text-9xl">
+          Identidad.<br>
+          Tradición.<br>
+          <span class="text-gradient-sport">Unión.</span>
+        </h1>
+
+        <p class="hero-stagger mt-6 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg lg:text-xl">
+          El club del barrio donde se crece, se comparte y se siente la camiseta. Explorá nuestra historia, novedades y disciplinas deportivas en Jujuy.
+        </p>
+
+        <div class="hero-stagger mt-9 flex flex-col gap-3.5 sm:flex-row sm:gap-4">
+          <a href="contacto.html" class="rounded-full bg-white px-8 py-4 text-center font-display text-xl font-extrabold uppercase tracking-wider text-club shadow-2xl transition duration-300 hover:-translate-y-1 hover:bg-club-soft">
+            Quiero ser parte
+          </a>
+          <a href="actividades.html" class="glass-btn rounded-full px-8 py-4 text-center font-display text-xl font-extrabold uppercase tracking-wider text-white transition duration-300 hover:-translate-y-1">
+            Explorar Disciplinas
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CINTA DEPORTIVA -->
+    <div class="relative overflow-hidden border-y border-club/15 bg-white py-3.5 text-club shadow-sm" aria-hidden="true">
+      <div id="marquee-track" class="flex w-max whitespace-nowrap font-display text-xl font-extrabold uppercase tracking-wider sm:text-2xl">
+        <div class="flex items-center">
+          <span class="px-5">Identidad</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Tradición</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Unión</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Villa Jardín de Reyes</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Crecimiento</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Esperanza</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Pertenencia</span><span class="text-club-accent">☘</span>
+        </div>
+        <div class="flex items-center">
+          <span class="px-5">Identidad</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Tradición</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Unión</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Villa Jardín de Reyes</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Crecimiento</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Esperanza</span><span class="text-club-accent">☘</span>
+          <span class="px-5">Pertenencia</span><span class="text-club-accent">☘</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. RESUMEN: QUIÉNES SOMOS -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="grid items-center gap-12 lg:grid-cols-2">
+        <div class="reveal-up relative">
+          <div class="overflow-hidden rounded-3xl bg-club shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=75" alt="Entrenamiento formativo en CAVJR" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 hover:scale-105">
+          </div>
+          <div class="absolute -bottom-6 right-4 rounded-2xl border-2 border-white/20 bg-club p-3.5 shadow-2xl sm:right-6">
+            <svg class="h-16 w-16 sm:h-20 sm:w-20" aria-hidden="true"><use href="#escudo" /></svg>
+          </div>
+        </div>
+
+        <div class="reveal-up">
+          <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Nuestra Institución</p>
+          <h2 class="mt-1 font-display text-4xl font-black uppercase leading-none text-club-dark sm:text-5xl">
+            Raíces en el barrio, mirada hacia el futuro
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-club-dark/80 sm:text-lg">
+            El <strong>Club Atlético Villa Jardín de Reyes</strong> consolida una imagen deportiva sólida y reconocible. Nuestro escudo concéntrico y el trébol de cuatro hojas simbolizan unidad, continuidad, buena fortuna y pertenencia.
+          </p>
+
+          <div class="stats-trigger mt-7 grid grid-cols-3 gap-3 sm:gap-4">
+            <div class="rounded-2xl bg-club p-4 text-white shadow-md sm:p-5">
+              <p class="font-display text-3xl font-black sm:text-4xl">+<span class="counter" data-target="150">0</span></p>
+              <p class="mt-1 text-xs text-white/85 sm:text-sm">socios activos</p>
+            </div>
+            <div class="rounded-2xl border border-club/15 bg-white p-4 sm:p-5">
+              <p class="font-display text-3xl font-black text-club sm:text-4xl"><span class="counter" data-target="6">0</span></p>
+              <p class="mt-1 text-xs text-club-dark/75 sm:text-sm">disciplinas</p>
+            </div>
+            <div class="rounded-2xl border border-club/15 bg-white p-4 sm:p-5">
+              <p class="font-display text-3xl font-black text-club sm:text-4xl"><span class="counter" data-target="100">0</span>%</p>
+              <p class="mt-1 text-xs text-club-dark/75 sm:text-sm">compromiso</p>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <a href="quienes-somos.html" class="inline-flex items-center gap-2 font-display text-xl font-extrabold uppercase tracking-wider text-club transition hover:translate-x-1 hover:text-club-mid">
+              Conocer historia, simbología y comisión →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RESUMEN: ACTIVIDADES DESTACADAS -->
+    <section class="bg-club-soft py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal-up flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Deporte y Formación</p>
+            <h2 class="mt-1 font-display text-4xl font-black uppercase leading-none text-club-dark sm:text-5xl">
+              Disciplinas destacadas
+            </h2>
+          </div>
+          <a href="actividades.html" class="inline-flex items-center gap-2 rounded-full bg-club px-6 py-3 font-display text-lg font-extrabold uppercase tracking-wider text-white shadow-md transition hover:-translate-y-0.5 hover:bg-club-mid">
+            Ver todas las actividades y horarios →
+          </a>
+        </div>
+
+        <div id="grilla-resumen" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- 5. RESUMEN: ÚLTIMAS NOTICIAS -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="reveal-up flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Actualidad</p>
+          <h2 class="mt-1 font-display text-4xl font-black uppercase leading-none text-club-dark sm:text-5xl">
+            Últimas novedades del club
+          </h2>
+        </div>
+        <a href="noticias.html" class="font-display text-xl font-extrabold uppercase tracking-wider text-club transition hover:translate-x-1 hover:text-club-mid">
+          Ir al portal de noticias y redes →
+        </a>
+      </div>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        <article class="sport-card reveal-card rounded-3xl border-l-8 border-club bg-white p-7 shadow-sm">
+          <span class="rounded-md bg-club-soft px-2.5 py-1 text-xs font-extrabold uppercase tracking-widest text-club">Institucional</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Abierta la inscripción temporada 2027</h3>
+          <p class="mt-2 text-club-dark/75">Sumate a nuestras categorías formativas y competitivas. Conocé los requisitos y horarios disponibles.</p>
+          <a href="noticias.html" class="mt-4 inline-block text-sm font-bold uppercase tracking-wider text-club underline underline-offset-4">Leer comunicado completo</a>
+        </article>
+
+        <article class="sport-card reveal-card rounded-3xl border-l-8 border-club-mid bg-white p-7 shadow-sm">
+          <span class="rounded-md bg-club-soft px-2.5 py-1 text-xs font-extrabold uppercase tracking-widest text-club-mid">Comunidad</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Gran encuentro familiar en el predio</h3>
+          <p class="mt-2 text-club-dark/75">Una jornada deportiva con partidos amistosos, buffet y sorteos junto a todos los vecinos de Villa Jardín de Reyes.</p>
+          <a href="noticias.html" class="mt-4 inline-block text-sm font-bold uppercase tracking-wider text-club underline underline-offset-4">Ver más novedades</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. CTA FINAL HACIA CONTACTO -->
+    <section class="hero-overlay py-16 text-white sm:py-20">
+      <div class="reveal-up mx-auto flex max-w-5xl flex-col items-center px-4 text-center sm:px-6">
+        <svg class="h-20 w-20 shadow-xl" aria-hidden="true"><use href="#escudo" /></svg>
+        <h2 class="mt-6 font-display text-4xl font-black uppercase leading-none sm:text-5xl lg:text-6xl">
+          ¿Querés vestir los colores del club?
+        </h2>
+        <p class="mt-4 max-w-xl text-base text-white/85 sm:text-lg">
+          Completá tu solicitud de socio online o acercate a nuestra secretaría en Villa Jardín de Reyes.
+        </p>
+        <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+          <a href="contacto.html" class="rounded-full bg-white px-8 py-4 font-display text-xl font-extrabold uppercase tracking-wider text-club shadow-xl transition hover:-translate-y-1 hover:bg-club-soft">
+            Completar formulario de socio
+          </a>
+          <a href="contacto.html#ubicacion" class="glass-btn rounded-full px-8 py-4 font-display text-xl font-extrabold uppercase tracking-wider text-white transition hover:-translate-y-1">
+            Horarios de secretaría
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-club-dark pb-24 pt-14 text-white/80 sm:pb-14">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
+      <div class="flex items-center gap-4">
+        <svg class="h-16 w-16 shrink-0" aria-hidden="true"><use href="#escudo" /></svg>
+        <div>
+          <p class="font-display text-xl font-black uppercase leading-tight text-white">Club Atlético<br>Villa Jardín de Reyes</p>
+          <p class="mt-1 text-xs font-semibold uppercase tracking-widest text-club-accent">Identidad · Tradición · Unión</p>
+        </div>
+      </div>
+      <ul class="space-y-2 text-sm font-medium">
+        <li><a class="transition hover:text-white" href="index.html">Inicio</a></li>
+        <li><a class="transition hover:text-white" href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a class="transition hover:text-white" href="noticias.html">Noticias</a></li>
+        <li><a class="transition hover:text-white" href="actividades.html">Actividades</a></li>
+        <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
+      </ul>
+      <div class="text-sm leading-relaxed">
+        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
+        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+        
+      </div>
+    </div>
+    <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
+      © <span id="y"></span> Club Atlético Villa Jardín de Reyes · CAVJR · Todos los derechos reservados
+    </p>
+  </footer>
+
+  <!-- WhatsApp Flotante -->
+  <a href="https://wa.me/5493880000000?text=Hola!%20Quiero%20ser%20parte%20del%20Club%20Atl%C3%A9tico%20Villa%20Jard%C3%ADn%20de%20Reyes" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp" class="fixed bottom-4 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-2xl transition duration-300 hover:scale-110 sm:bottom-6 sm:right-6 sm:h-16 sm:w-16">
+    <svg viewBox="0 0 32 32" class="h-8 w-8 fill-current" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.8 1.5 5.6 1.5 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.4 1.1 1.2-4.2-.3-.4a10 10 0 0 1-1.6-5.5C5.5 9.9 10.2 5.4 16 5.4s10.5 4.5 10.5 10.1S21.8 25.8 16 25.8zm5.8-7.5c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.5 8.5 0 0 1-4.2-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.9 1.3 3.4 1.4 3.6 2.5 3.8 6.1 5.3c2.3 1 3.2 1 4.3.9.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
