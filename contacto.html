@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto y Sumate · Club Atlético Villa Jardín de Reyes (CAVJR)</title>
-  <meta name="description" content="Asociate al Club Atlético Villa Jardín de Reyes. Ubicación, horarios de secretaría, WhatsApp y formulario de inscripción.">
+  <meta name="description" content="Asociate al Club Atlético Villa Jardín de Reyes. Ubicación, teléfonos, WhatsApp, correo y redes sociales.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
       theme: {
         extend: {
           colors: {
-            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+            club: { DEFAULT: '#0B543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
           },
           fontFamily: {
             display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
@@ -24,6 +24,7 @@
       }
     };
   </script>
+  <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
@@ -32,30 +33,8 @@
 
   <!-- Escudo Oficial -->
   <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
-    <defs>
-      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
-      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
-    </defs>
     <symbol id="escudo" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
-      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
-      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
-      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
-        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
-      </text>
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
-        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
-      </text>
-      <g transform="translate(50, 51) scale(0.88, 1.32)">
-        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
-      </g>
-      <g transform="translate(50, 76.5)" fill="#08543C">
-        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
-        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
-        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
-      </g>
+      <image href="img/escudo.png" width="100" height="100" />
     </symbol>
   </svg>
 
@@ -102,7 +81,7 @@
           Sumate a la <span class="text-gradient-sport">Familia CAVJR</span>
         </h1>
         <p class="hero-stagger mt-4 max-w-2xl text-base text-white/85 sm:text-lg">
-          Completá el formulario digital de inscripción o comunicate directamente con nuestra secretaría en Villa Jardín de Reyes.
+          Asociate, inscribí a tu hijo o hija en la escuela de fútbol o acercanos tu propuesta. Escribinos y te respondemos.
         </p>
       </div>
     </section>
@@ -113,27 +92,29 @@
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
           <span class="text-2xl">📍</span>
           <h2 class="mt-3 font-display text-xl font-black uppercase text-club">Dónde estamos</h2>
-          <p class="mt-1 text-sm text-club-dark/80">Villa Jardín de Reyes, Jujuy. (Completar calle y altura del predio)</p>
+          <p class="mt-1 text-sm text-club-dark/80">Av. Jorge Cafrune N° 2399, Villa Jardín de Reyes, San Salvador de Jujuy.</p>
         </div>
 
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
-          <span class="text-2xl">🕒</span>
-          <h2 class="mt-3 font-display text-xl font-black uppercase text-club">Secretaría</h2>
-          <p class="mt-1 text-sm text-club-dark/80">Lun a Vie: 17:00 a 21:00 h<br>Sábados: 9:00 a 12:00 h</p>
+          <span class="text-2xl">✉️</span>
+          <h2 class="mt-3 font-display text-xl font-black uppercase text-club">Correo oficial</h2>
+          <a href="mailto:clubvillajardindereyes.oficial@gmail.com" class="mt-1 inline-block break-words text-sm font-bold text-club underline underline-offset-4">clubvillajardindereyes.oficial<wbr>@gmail.com</a>
         </div>
 
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
           <span class="text-2xl">💬</span>
-          <h2 class="mt-3 font-display text-xl font-black uppercase text-club">WhatsApp Oficial</h2>
-          <a href="https://wa.me/5493880000000" class="mt-1 inline-block break-all text-sm font-bold text-club underline underline-offset-4">+54 9 388 000-0000</a>
+          <h2 class="mt-3 font-display text-xl font-black uppercase text-club">WhatsApp oficial</h2>
+          <p class="mt-1 text-xs text-club-dark/70">Solo mensajes, no llamadas</p>
+          <a href="https://wa.me/5493884551471" class="mt-1 inline-block break-all text-sm font-bold text-club underline underline-offset-4">388 455-1471</a><br>
+          <a href="tel:+543886084410" class="mt-1 inline-block text-sm font-bold text-club underline underline-offset-4">388 608-4410</a>
         </div>
 
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
           <span class="text-2xl">🌐</span>
           <h2 class="mt-3 font-display text-xl font-black uppercase text-club">Redes Sociales</h2>
           <div class="mt-1 flex gap-4 text-sm font-bold text-club">
-            <a href="https://www.facebook.com/PAGINA-DEL-CLUB" target="_blank" rel="noopener" class="underline underline-offset-4">Facebook</a>
-            <a href="https://www.instagram.com/CUENTA-DEL-CLUB" target="_blank" rel="noopener" class="underline underline-offset-4">Instagram</a>
+            <a href="https://www.facebook.com/CLUBVILLAJARDINDEREYES" target="_blank" rel="noopener" class="underline underline-offset-4">Facebook</a>
+            <a href="https://www.instagram.com/clubvillajardindereyes/" target="_blank" rel="noopener" class="underline underline-offset-4">Instagram</a>
           </div>
         </div>
       </div>
@@ -145,12 +126,13 @@
         <!-- Columna Beneficios y Mapa -->
         <div class="space-y-6 lg:col-span-5">
           <div class="reveal-card rounded-3xl bg-club p-7 text-white shadow-xl">
-            <h2 class="font-display text-3xl font-black uppercase">☘ Beneficios de hacerte socio</h2>
+            <h2 class="font-display text-3xl font-black uppercase">☘ Ser socio o socia del club</h2>
             <ul class="mt-4 space-y-2.5 text-sm text-white/90 sm:text-base">
-              <li>• Acceso pleno a todas las disciplinas y espacios del club</li>
-              <li>• Descuentos familiares en cuotas deportivas</li>
-              <li>• Participación en asambleas y eventos institucionales</li>
-              <li>• Identidad y pertenencia a la familia de Villa Jardín de Reyes</li>
+              <li>• <strong>Activos:</strong> usan las instalaciones, votan en las asambleas y pueden ser elegidos autoridades.*</li>
+              <li>• <strong>Cadetes:</strong> es la categoría para los menores de edad.</li>
+              <li>• <strong>Protectores:</strong> acompañan al club con una cuota mayor.</li>
+              <li>• <strong>Cómo se ingresa:</strong> con una solicitud escrita (nombre, DNI y domicilio) que resuelve la Comisión Directiva.</li>
+              <li class="text-xs text-white/75">* Para integrar la Comisión hay que ser mayor de 21 años y tener un año de antigüedad. Estatuto, arts. 6 a 13 y 19.</li>
             </ul>
           </div>
 
@@ -169,20 +151,36 @@
 
         <!-- Columna Google Form sin doble scroll -->
         <div class="reveal-card min-w-0 rounded-3xl border border-club/15 bg-white p-5 shadow-xl sm:p-8 lg:col-span-7">
-          <h2 class="font-display text-3xl font-black uppercase text-club sm:text-4xl">Solicitud de inscripción online</h2>
-          <p class="mt-1 mb-5 text-sm text-club-dark/75">Completá tus datos y la secretaría se pondrá en contacto para confirmar tu alta.</p>
+          <h2 class="font-display text-3xl font-black uppercase text-club sm:text-4xl">Escribinos</h2>
+          <p class="mt-1 mb-5 text-sm text-club-dark/75">Completá estos datos y se abre WhatsApp con el mensaje armado. La página no guarda ninguna información.</p>
 
-          <div class="form-embed-container w-full overflow-hidden rounded-2xl border-2 border-dashed border-club/25 bg-club-soft">
-            <!-- PEGAR ACÁ LA URL DE INSERCIÓN (src) DE TU GOOGLE FORM -->
-            <iframe
-              src=""
-              title="Formulario de inscripción CAVJR"
-              loading="lazy"
-              scrolling="no"
-              class="google-form-iframe block w-full border-0">
-              Cargando formulario de inscripción…
-            </iframe>
+          <form id="form-consulta" data-whatsapp="5493884551471" class="space-y-4 rounded-2xl bg-club-soft p-5 sm:p-6">
+            <label class="block text-sm font-bold text-club-dark">Nombre y apellido
+              <input name="nombre" type="text" required autocomplete="name" class="mt-1 block w-full rounded-xl border border-club/25 bg-white px-4 py-3 text-base text-club-dark">
+            </label>
+            <label class="block text-sm font-bold text-club-dark">¿Sobre qué querés consultar?
+              <select name="motivo" class="mt-1 block w-full rounded-xl border border-club/25 bg-white px-4 py-3 text-base text-club-dark">
+                <option>Escuela de fútbol infantil</option>
+                <option>Divisiones inferiores (Sub 13 a Sub 19)</option>
+                <option>Campeonato juvenil de verano</option>
+                <option>Quiero ser socio o socia</option>
+                <option>Vóley o hockey (próximamente)</option>
+                <option>Quiero colaborar o ser sponsor</option>
+                <option>Otra consulta</option>
+              </select>
+            </label>
+            <label class="block text-sm font-bold text-club-dark">Mensaje (opcional)
+              <textarea name="mensaje" rows="4" class="mt-1 block w-full rounded-xl border border-club/25 bg-white px-4 py-3 text-base text-club-dark"></textarea>
+            </label>
+            <p class="text-xs text-club-dark/70">Si la consulta es por un menor de edad, tiene que escribir la madre, el padre o el adulto responsable.</p>
+            <button type="submit" class="w-full rounded-full bg-club py-4 font-display text-xl font-extrabold uppercase tracking-wider text-white transition hover:bg-club-mid">Enviar por WhatsApp</button>
+          </form>
+
+          <!-- GOOGLE FORM (OPCIONAL): cuando el club tenga su formulario, reemplazar el <form> de arriba por esto:
+          <div class="form-embed-container w-full overflow-hidden rounded-2xl bg-club-soft">
+            <iframe src="URL_DE_INSERCION_DEL_FORM" title="Formulario de inscripción CAVJR" loading="lazy" class="google-form-iframe block w-full border-0"></iframe>
           </div>
+          -->
         </div>
       </div>
     </section>
@@ -206,8 +204,11 @@
         <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
       </ul>
       <div class="text-sm leading-relaxed">
-        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
-        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+        <p class="font-semibold text-white">Av. Jorge Cafrune N° 2399<br>Villa Jardín de Reyes · San Salvador de Jujuy</p>
+        <p class="mt-1">WhatsApp (solo mensajes): <a class="hover:text-white" href="https://wa.me/5493884551471">388 455-1471</a><br>Otro contacto: <a class="hover:text-white" href="tel:+543886084410">388 608-4410</a></p>
+        <p class="mt-1 break-all"><a class="hover:text-white" href="mailto:clubvillajardindereyes.oficial@gmail.com">clubvillajardindereyes.oficial@gmail.com</a></p>
+        <p class="mt-1"><a class="underline underline-offset-4 hover:text-white" href="https://www.facebook.com/CLUBVILLAJARDINDEREYES" target="_blank" rel="noopener">Facebook</a> · <a class="underline underline-offset-4 hover:text-white" href="https://www.instagram.com/clubvillajardindereyes/" target="_blank" rel="noopener">Instagram</a></p>
+        <p class="mt-2 text-xs text-white/60">Personería Jurídica: Decreto N° 4180-G/1992</p>
       </div>
     </div>
     <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
@@ -216,12 +217,12 @@
   </footer>
 
   <!-- WhatsApp Flotante -->
-  <a href="https://wa.me/5493880000000?text=Hola!%20Quiero%20ser%20parte%20del%20Club%20Atl%C3%A9tico%20Villa%20Jard%C3%ADn%20de%20Reyes" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp" class="fixed bottom-4 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-2xl transition duration-300 hover:scale-110 sm:bottom-6 sm:right-6 sm:h-16 sm:w-16">
+  <a href="https://wa.me/5493884551471?text=Hola!%20Quiero%20ser%20parte%20del%20Club%20Atl%C3%A9tico%20Villa%20Jard%C3%ADn%20de%20Reyes" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp" class="fixed bottom-4 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-2xl transition duration-300 hover:scale-110 sm:bottom-6 sm:right-6 sm:h-16 sm:w-16">
     <svg viewBox="0 0 32 32" class="h-8 w-8 fill-current" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.8 1.5 5.6 1.5 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.4 1.1 1.2-4.2-.3-.4a10 10 0 0 1-1.6-5.5C5.5 9.9 10.2 5.4 16 5.4s10.5 4.5 10.5 10.1S21.8 25.8 16 25.8zm5.8-7.5c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.5 8.5 0 0 1-4.2-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.9 1.3 3.4 1.4 3.6 2.5 3.8 6.1 5.3c2.3 1 3.2 1 4.3.9.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>
   </a>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="Js/script.js" defer></script>
 </body>
 </html>

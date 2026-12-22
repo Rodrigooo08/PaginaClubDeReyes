@@ -14,7 +14,7 @@
       theme: {
         extend: {
           colors: {
-            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+            club: { DEFAULT: '#0B543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
           },
           fontFamily: {
             display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
@@ -24,6 +24,7 @@
       }
     };
   </script>
+  <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
@@ -32,30 +33,8 @@
 
   <!-- Escudo Oficial -->
   <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
-    <defs>
-      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
-      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
-    </defs>
     <symbol id="escudo" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
-      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
-      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
-      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
-        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
-      </text>
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
-        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
-      </text>
-      <g transform="translate(50, 51) scale(0.88, 1.32)">
-        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
-      </g>
-      <g transform="translate(50, 76.5)" fill="#08543C">
-        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
-        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
-        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
-      </g>
+      <image href="img/escudo.png" width="100" height="100" />
     </symbol>
   </svg>
 
@@ -103,7 +82,7 @@
             Nuestra Identidad,<br><span class="text-gradient-sport">Nuestra Historia</span>
           </h1>
           <p class="hero-stagger mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
-            Una institución deportiva nacida del encuentro vecinal en Villa Jardín de Reyes, construida sobre valores de esfuerzo colectivo, pertenencia y formación integral.
+            Una institución deportiva fundada por vecinos el 27 de octubre de 1992 para integrar a los habitantes de Villa Jardín de Reyes en lo deportivo, lo cultural y lo social.
           </p>
         </div>
         <div class="hero-stagger flex justify-center lg:col-span-4 lg:justify-end">
@@ -147,7 +126,7 @@
           <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-club font-display text-2xl font-black text-white">03</span>
           <h3 class="mt-5 font-display text-2xl font-black uppercase text-club">Sistema Bicromático</h3>
           <p class="mt-2 leading-relaxed text-club-dark/75">
-            <strong>Verde Institucional (#08543C)</strong> y <strong>Blanco (#FFFFFF)</strong>. Alto contraste deportivo que nos vincula con el crecimiento, la esperanza y el paisaje de Reyes.
+            <strong>Verde Institucional (#0B543C)</strong> y <strong>Blanco (#FFFFFF)</strong>. Alto contraste deportivo que nos vincula con el crecimiento, la esperanza y el paisaje de Reyes.
           </p>
         </article>
       </div>
@@ -162,37 +141,97 @@
             Un punto de encuentro para todo Reyes
           </h2>
           <p class="mt-5 leading-relaxed text-club-dark/80">
-            Desde nuestros primeros entrenamientos barriales hasta la consolidación de múltiples disciplinas, el club cumple un rol social y deportivo fundamental en la comunidad.
+            El predio recibe cada semana a chicos, chicas, jóvenes y adultos de Reyes y de toda la ciudad. Está dentro de la Reserva de Biosfera de las Yungas, y queremos que el club crezca cuidando ese paisaje.
           </p>
-          <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&q=75" alt="Equipo juvenil reunido" loading="lazy" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover shadow-xl">
+          <img src="img/encuentro.jpg" alt="Familias, profes y equipos reunidos en el predio del club" loading="lazy" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover shadow-xl">
         </div>
 
         <div class="timeline-line space-y-8 pl-2 lg:col-span-7">
           <div class="reveal-card relative pl-12">
-            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">I</span>
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">1992</span>
             <div class="rounded-2xl bg-white p-6 shadow-sm">
-              <h3 class="font-display text-2xl font-black uppercase text-club">Los primeros pasos en el barrio</h3>
-              <p class="mt-2 text-club-dark/75">Familias y deportistas de Villa Jardín de Reyes se organizan para crear un espacio propio de contención, recreación y competencia sana.</p>
+              <h3 class="font-display text-2xl font-black uppercase text-club">Un grupo de vecinos funda el club</h3>
+              <p class="mt-2 text-club-dark/75">El 27 de octubre de 1992 nace el Club Atlético Villa Jardín de Reyes. El 17 de noviembre de ese año obtiene su personería jurídica por Decreto N° 4180-G.</p>
             </div>
           </div>
 
           <div class="reveal-card relative pl-12">
-            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">II</span>
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">2026</span>
             <div class="rounded-2xl bg-white p-6 shadow-sm">
-              <h3 class="font-display text-2xl font-black uppercase text-club">Crecimiento de las divisiones formativas</h3>
-              <p class="mt-2 text-club-dark/75">Se incorporan categorías infantiles, juveniles y la escuelita de iniciación deportiva para niños y niñas desde los 4 años.</p>
+              <h3 class="font-display text-2xl font-black uppercase text-club">Nueva Comisión Directiva</h3>
+              <p class="mt-2 text-club-dark/75">La Asamblea del 19 de julio de 2026 elige a las autoridades para el período 2026–2028 y comienza una etapa de reorganización institucional.</p>
             </div>
           </div>
 
           <div class="reveal-card relative pl-12">
-            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">III</span>
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">2026</span>
             <div class="rounded-2xl bg-white p-6 shadow-sm">
-              <h3 class="font-display text-2xl font-black uppercase text-club">Apertura polideportiva e identidad renovada</h3>
-              <p class="mt-2 text-club-dark/75">Con la suma de vóley, básquet y la estandarización de nuestra identidad visual oficial, el CAVJR proyecta nuevas metas institucionales.</p>
+              <h3 class="font-display text-2xl font-black uppercase text-club">La escuela de fútbol se suma al club</h3>
+              <p class="mt-2 text-club-dark/75">La escuela de fútbol infantil pasa a ser parte de la institución, con la máxima prioridad en el uso del predio. Hoy reúne a más de 100 chicos y chicas.</p>
+            </div>
+          </div>
+
+          <div class="reveal-card relative pl-12">
+            <span class="absolute left-0 top-1 flex h-10 w-10 items-center justify-center rounded-full bg-club font-display text-sm font-black text-white shadow">2026</span>
+            <div class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-2xl font-black uppercase text-club">Primera Copa Villa Jardín de Reyes</h3>
+              <p class="mt-2 text-club-dark/75">El 22 y 23 de noviembre el club organiza en su sede la primera edición de su copa de fútbol infantil, con categorías masculinas, femenina y una especial para los más chicos.</p>
             </div>
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- HOMENAJE A LA COMISIÓN FUNDADORA -->
+    <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 sm:pt-24 lg:px-8">
+      <div class="reveal-up rounded-3xl bg-club p-7 text-white shadow-xl sm:p-12">
+        <p class="font-display text-lg font-extrabold uppercase tracking-widest text-white/75">Comisión Directiva fundadora · 1992</p>
+        <blockquote class="mt-3 max-w-4xl font-display text-2xl font-bold leading-snug sm:text-3xl">“A quienes en 1992 convirtieron el sueño de unos vecinos en una casa para todos: un lugar de encuentro, deporte y comunidad que sigue creciendo gracias a su legado.”</blockquote>
+        <p class="mt-6 text-lg font-bold">Ponciano Martínez Ortega, presidente fundador</p>
+        <p class="mt-2 max-w-4xl text-sm leading-relaxed text-white/85 sm:text-base">Faustino Lacsi (vicepresidente) · Alicia Sosa (secretaria general) · Sandro Madrigal (secretario de actas) · Guillermo Fernández (prosecretario) · Oscar Silvera (tesorero) · Hilda Heredia (protesorera) · Vocales: Sumbay, Cardozo, Velásquez, Aima, Bautista y Antequera.</p>
+      </div>
+    </section>
+
+    <!-- PROYECTOS DEL CLUB -->
+    <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 sm:pt-24 lg:px-8">
+      <div class="reveal-up max-w-3xl">
+        <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Hacia dónde vamos</p>
+        <h2 class="mt-1 font-display text-4xl font-black uppercase text-club-dark sm:text-5xl">El club que proyectamos</h2>
+        <p class="mt-4 text-base text-club-dark/80 sm:text-lg">Un plan por etapas, sujeto a financiamiento y autorizaciones. Cada obra es independiente y puede tener su propio padrino o sponsor.</p>
+      </div>
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">💡</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Iluminación de la cancha</h3>
+          <p class="mt-1 text-club-dark/75">Para entrenar y jugar de noche y sumar horarios para las inferiores y los campeonatos.</p>
+        </article>
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">🚰</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Agua potable y energía</h3>
+          <p class="mt-1 text-club-dark/75">Los servicios básicos para todo el predio.</p>
+        </article>
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">🚿</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Baños y vestuarios</h3>
+          <p class="mt-1 text-club-dark/75">Sanitarios, duchas y vestidores para deportistas y público.</p>
+        </article>
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">🏟️</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Tribuna y segunda cancha</h3>
+          <p class="mt-1 text-club-dark/75">Tribuna cubierta con vestuarios y otra cancha de fútbol 11.</p>
+        </article>
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">🏐</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Más disciplinas</h3>
+          <p class="mt-1 text-club-dark/75">Canchas de básquet, vóley y vóley playa.</p>
+        </article>
+        <article class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 shadow-sm">
+          <span class="text-3xl">🌳</span>
+          <h3 class="mt-3 font-display text-2xl font-black uppercase text-club">Un club sustentable</h3>
+          <p class="mt-1 text-club-dark/75">Arbolado con especies nativas de las Yungas, quincho, buffet y espacios para las familias.</p>
+        </article>
+      </div>
+      <a href="contacto.html#formulario" class="mt-8 inline-block rounded-full bg-club px-7 py-3.5 font-display text-lg font-extrabold uppercase tracking-wider text-white transition hover:bg-club-mid">Quiero colaborar con el club</a>
     </section>
 
     <!-- COMISIÓN DIRECTIVA (BLOQUE EDITABLE) -->
@@ -200,29 +239,29 @@
       <div class="reveal-up text-center">
         <p class="font-display text-lg font-extrabold uppercase tracking-widest text-club-mid">Conducción Institucional</p>
         <h2 class="mt-1 font-display text-4xl font-black uppercase text-club-dark sm:text-5xl">Comisión Directiva</h2>
-        <p class="mx-auto mt-3 max-w-xl text-sm text-club-dark/70">Autoridades que trabajan ad honorem por el crecimiento diario del club (completar con nombres actuales).</p>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-club-dark/70">Autoridades electas en la Asamblea del 19 de julio de 2026, con mandato hasta el 19 de julio de 2028. Trabajan ad honorem.</p>
       </div>
 
       <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
           <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Presidencia</span>
-          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Presidente/a</h3>
-          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">José Luis Brun</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Presidente</p>
         </div>
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
           <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Vicepresidencia</span>
-          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Vicepresidente/a</h3>
-          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Silvana Araceli Guillén</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Vicepresidenta</p>
         </div>
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
           <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Secretaría</span>
-          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Secretario/a General</h3>
-          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Iris Melisa Márquez</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Secretaria</p>
         </div>
         <div class="sport-card reveal-card rounded-2xl border border-club/15 bg-white p-6 text-center shadow-sm">
           <span class="text-xs font-extrabold uppercase tracking-widest text-club-mid">Tesorería</span>
-          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Tesorero/a</h3>
-          <p class="mt-1 text-sm text-club-dark/70">Nombre y Apellido</p>
+          <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark">Cristian Alejandro Martearena</h3>
+          <p class="mt-1 text-sm text-club-dark/70">Tesorero</p>
         </div>
       </div>
     </section>
@@ -246,8 +285,11 @@
         <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
       </ul>
       <div class="text-sm leading-relaxed">
-        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
-        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+        <p class="font-semibold text-white">Av. Jorge Cafrune N° 2399<br>Villa Jardín de Reyes · San Salvador de Jujuy</p>
+        <p class="mt-1">WhatsApp (solo mensajes): <a class="hover:text-white" href="https://wa.me/5493884551471">388 455-1471</a><br>Otro contacto: <a class="hover:text-white" href="tel:+543886084410">388 608-4410</a></p>
+        <p class="mt-1 break-all"><a class="hover:text-white" href="mailto:clubvillajardindereyes.oficial@gmail.com">clubvillajardindereyes.oficial@gmail.com</a></p>
+        <p class="mt-1"><a class="underline underline-offset-4 hover:text-white" href="https://www.facebook.com/CLUBVILLAJARDINDEREYES" target="_blank" rel="noopener">Facebook</a> · <a class="underline underline-offset-4 hover:text-white" href="https://www.instagram.com/clubvillajardindereyes/" target="_blank" rel="noopener">Instagram</a></p>
+        <p class="mt-2 text-xs text-white/60">Personería Jurídica: Decreto N° 4180-G/1992</p>
       </div>
     </div>
     <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
@@ -257,6 +299,6 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="Js/script.js" defer></script>
 </body>
 </html>

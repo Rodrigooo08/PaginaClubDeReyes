@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Actividades y Horarios · Club Atlético Villa Jardín de Reyes (CAVJR)</title>
-  <meta name="description" content="Conocé todas las disciplinas, categorías y horarios de entrenamiento del Club Atlético Villa Jardín de Reyes.">
+  <meta name="description" content="Escuela de fútbol, divisiones inferiores, campeonatos y horarios del Club Atlético Villa Jardín de Reyes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
       theme: {
         extend: {
           colors: {
-            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+            club: { DEFAULT: '#0B543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
           },
           fontFamily: {
             display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
@@ -24,6 +24,7 @@
       }
     };
   </script>
+  <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
@@ -32,30 +33,8 @@
 
   <!-- Escudo Oficial -->
   <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
-    <defs>
-      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
-      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
-    </defs>
     <symbol id="escudo" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
-      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
-      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
-      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
-        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
-      </text>
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
-        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
-      </text>
-      <g transform="translate(50, 51) scale(0.88, 1.32)">
-        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
-      </g>
-      <g transform="translate(50, 76.5)" fill="#08543C">
-        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
-        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
-        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
-      </g>
+      <image href="img/escudo.png" width="100" height="100" />
     </symbol>
   </svg>
 
@@ -99,10 +78,10 @@
           <a href="index.html" class="hover:underline">Inicio</a> / <span class="text-white/80">Actividades</span>
         </nav>
         <h1 class="hero-stagger font-display text-5xl font-black uppercase leading-none sm:text-6xl lg:text-7xl">
-          Disciplinas &amp; <span class="text-gradient-sport">Horarios</span>
+          Actividades &amp; <span class="text-gradient-sport">Horarios</span>
         </h1>
         <p class="hero-stagger mt-4 max-w-2xl text-base text-white/85 sm:text-lg">
-          Filtrá por deporte para consultar días, horarios y espacios de entrenamiento. Todos los horarios pueden confirmarse previamente en secretaría.
+          Filtrá para consultar días y horarios. Todos están sujetos a modificaciones: confirmalos con el club antes de venir.
         </p>
       </div>
     </section>
@@ -111,11 +90,11 @@
     <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div class="flex flex-wrap gap-2.5" role="group" aria-label="Filtrar disciplinas">
-          <button type="button" data-act-filter="todas" class="filter-btn active rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">Todas (6)</button>
+          <button type="button" data-act-filter="todas" class="filter-btn active rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">Todas</button>
           <button type="button" data-act-filter="futbol" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">⚽ Fútbol</button>
           <button type="button" data-act-filter="voley" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">🏐 Vóley</button>
-          <button type="button" data-act-filter="basquet" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">🏀 Básquet</button>
-          <button type="button" data-act-filter="iniciacion" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">👟 Iniciación</button>
+          <button type="button" data-act-filter="hockey" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">🏑 Hockey</button>
+          <button type="button" data-act-filter="campeonatos" class="filter-btn rounded-full border border-club/20 bg-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-club">🏆 Campeonatos</button>
         </div>
         
       </div>
@@ -135,14 +114,16 @@
                 ¿Qué necesitás para empezar a entrenar?
               </h2>
               <ul class="mt-4 space-y-2.5 text-sm font-medium text-club-dark/85 sm:text-base">
-                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Fotocopia de DNI del jugador/a (y del tutor en caso de menores).</li>
-                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Certificado de apto físico vigente firmado por profesional médico.</li>
-                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Completar la ficha de inscripción digital o presencial en secretaría.</li>
+                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Fotocopia del DNI del jugador o jugadora y, si es menor, del adulto responsable.</li>
+                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Autorización firmada por madre, padre o tutor para los menores de edad.</li>
+                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Ficha de inscripción completa, con una foto 4x4. Te la damos en el club.</li>
+                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Fotocopia del carnet de obra social, si tiene.</li>
+                <li class="flex items-start gap-2.5"><span class="font-bold text-club">✔</span> Para las categorías que compiten, consultá por el certificado de apto físico.</li>
               </ul>
             </div>
             <div class="rounded-2xl bg-club p-6 text-white lg:col-span-5">
               <h3 class="font-display text-2xl font-black uppercase">¿Tenés dudas sobre categorías?</h3>
-              <p class="mt-2 text-sm text-white/85">Escribinos directamente por WhatsApp o acercate de lunes a viernes de 17:00 a 21:00 h.</p>
+              <p class="mt-2 text-sm text-white/85">Escribinos por WhatsApp al 388 455-1471 (solo mensajes, no llamadas) o acercate al predio de lunes a viernes de 15 a 17 h, cuando entrena la escuela de fútbol.</p>
               <a href="contacto.html" class="mt-5 block rounded-full bg-white py-3.5 text-center font-display text-lg font-extrabold uppercase tracking-wider text-club transition hover:bg-club-soft">
                 Ir a Inscripción y Contacto
               </a>
@@ -171,8 +152,11 @@
         <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
       </ul>
       <div class="text-sm leading-relaxed">
-        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
-        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+        <p class="font-semibold text-white">Av. Jorge Cafrune N° 2399<br>Villa Jardín de Reyes · San Salvador de Jujuy</p>
+        <p class="mt-1">WhatsApp (solo mensajes): <a class="hover:text-white" href="https://wa.me/5493884551471">388 455-1471</a><br>Otro contacto: <a class="hover:text-white" href="tel:+543886084410">388 608-4410</a></p>
+        <p class="mt-1 break-all"><a class="hover:text-white" href="mailto:clubvillajardindereyes.oficial@gmail.com">clubvillajardindereyes.oficial@gmail.com</a></p>
+        <p class="mt-1"><a class="underline underline-offset-4 hover:text-white" href="https://www.facebook.com/CLUBVILLAJARDINDEREYES" target="_blank" rel="noopener">Facebook</a> · <a class="underline underline-offset-4 hover:text-white" href="https://www.instagram.com/clubvillajardindereyes/" target="_blank" rel="noopener">Instagram</a></p>
+        <p class="mt-2 text-xs text-white/60">Personería Jurídica: Decreto N° 4180-G/1992</p>
       </div>
     </div>
     <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
@@ -182,6 +166,6 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="Js/script.js" defer></script>
 </body>
 </html>

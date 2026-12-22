@@ -38,66 +38,77 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 3. Base de datos de Actividades (usada en Inicio como resumen y en Actividades completa)
+  // PARA EDITAR HORARIOS: cambiá los textos de esta lista. Las 3 primeras aparecen en Inicio.
   const actividades = [
     {
       icono: '⚽',
-      titulo: 'Fútbol Infantil',
+      titulo: 'Escuela de fútbol infantil',
       filtro: 'futbol',
-      categoria: 'Sub 8 · Sub 10 · Sub 12',
-      dias: 'Lun, mié y vie',
-      horario: '17:30 a 19:00 h',
-      lugar: 'Cancha Principal',
-      cupo: 'Inscripción abierta'
+      categoria: 'Chicos y chicas',
+      dias: 'Lunes a viernes',
+      horario: '15:00 a 17:00 h',
+      cupo: 'Inscripción abierta',
+      boton: 'Quiero sumarme'
     },
     {
       icono: '⚽',
-      titulo: 'Fútbol Juvenil',
+      titulo: 'Divisiones inferiores',
       filtro: 'futbol',
-      categoria: 'Sub 14 · Sub 16',
-      dias: 'Mar y jue',
-      horario: '18:00 a 20:00 h',
-      lugar: 'Cancha Principal',
-      cupo: 'Inscripción abierta'
+      categoria: 'Sub 13 · Sub 15 · Sub 17 · Sub 19',
+      dias: 'A confirmar',
+      horario: 'A confirmar',
+      cupo: 'Planteles en formación',
+      boton: 'Quiero sumarme'
     },
     {
       icono: '🏆',
-      titulo: 'Primera División',
-      filtro: 'futbol',
-      categoria: 'Plantel Superior',
-      dias: 'Mar, jue y sáb',
-      horario: '20:00 a 22:00 h',
-      lugar: 'Cancha Principal',
-      cupo: 'Pruebas abiertas'
+      titulo: 'Campeonato juvenil de verano',
+      filtro: 'campeonatos',
+      categoria: 'Enero y febrero de 2027',
+      dias: 'Femenino: mar y jue · Masculino: lun, mié y vie',
+      horario: '15:00 a 19:00 h',
+      cupo: 'En organización',
+      boton: 'Consultar'
+    },
+    {
+      icono: '🏆',
+      titulo: 'Campeonato de Estatales',
+      filtro: 'campeonatos',
+      categoria: 'Fútbol',
+      dias: 'Viernes',
+      horario: '14:00 a 18:00 h',
+      cupo: 'En el predio',
+      boton: 'Consultar'
+    },
+    {
+      icono: '🏆',
+      titulo: 'Campeonato Liga Fundación Norte',
+      filtro: 'campeonatos',
+      categoria: 'Juveniles y mayores',
+      dias: 'Sábados',
+      horario: '14:00 a 19:00 h',
+      cupo: 'En el predio',
+      boton: 'Consultar'
     },
     {
       icono: '🏐',
       titulo: 'Vóley',
       filtro: 'voley',
-      categoria: 'Femenino y Mixto',
-      dias: 'Lun y mié',
-      horario: '19:00 a 21:00 h',
-      lugar: 'Playón Polideportivo',
-      cupo: 'Inscripción abierta'
+      categoria: 'Nueva disciplina',
+      dias: 'A confirmar',
+      horario: 'A confirmar',
+      cupo: 'Próximamente',
+      boton: 'Me interesa'
     },
     {
-      icono: '🏀',
-      titulo: 'Básquet',
-      filtro: 'basquet',
-      categoria: 'Mini · Juveniles',
-      dias: 'Mar y jue',
-      horario: '17:00 a 19:00 h',
-      lugar: 'Playón Polideportivo',
-      cupo: 'Inscripción abierta'
-    },
-    {
-      icono: '👟',
-      titulo: 'Escuelita de Iniciación',
-      filtro: 'iniciacion',
-      categoria: 'Niños y niñas de 4 a 7 años',
-      dias: 'Sábados',
-      horario: '10:00 a 12:00 h',
-      lugar: 'Sector Formativo',
-      cupo: 'Cupos disponibles'
+      icono: '🏑',
+      titulo: 'Hockey',
+      filtro: 'hockey',
+      categoria: 'Nueva disciplina',
+      dias: 'A confirmar',
+      horario: 'A confirmar',
+      cupo: 'Próximamente',
+      boton: 'Me interesa'
     }
   ];
 
@@ -113,11 +124,11 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-club text-3xl text-white shadow-md transition-transform duration-300 group-hover:scale-110">
               ${act.icono}
             </div>
-            <span class="rounded-full bg-club-soft px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-club">${act.dias}</span>
+            <span class="rounded-full bg-club-soft px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-club">${act.cupo}</span>
           </div>
           <h3 class="mt-5 font-display text-2xl font-black uppercase text-club sm:text-3xl">${act.titulo}</h3>
           <p class="mt-1 text-sm font-bold uppercase tracking-wide text-club-mid">${act.categoria}</p>
-          <p class="mt-4 border-t border-club/10 pt-3 text-sm font-semibold text-club-dark/80">🕒 ${act.horario}</p>
+          <p class="mt-4 border-t border-club/10 pt-3 text-sm font-semibold text-club-dark/80">🕒 ${act.dias}${act.horario === 'A confirmar' ? '' : ' · ' + act.horario}</p>
         </article>`
       )
       .join('');
@@ -156,14 +167,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 <dt class="font-medium text-club-dark/65">Horario</dt>
                 <dd class="text-right font-bold text-club-dark">${act.horario}</dd>
               </div>
-              <div class="flex justify-between gap-3">
-                <dt class="font-medium text-club-dark/65">Espacio</dt>
-                <dd class="text-right font-bold text-club-dark">${act.lugar}</dd>
-              </div>
             </dl>
           </div>
-          <a href="contacto.html" class="mt-6 block rounded-xl bg-club-soft py-2.5 text-center font-display text-base font-extrabold uppercase tracking-wider text-club transition hover:bg-club hover:text-white">
-            Inscribirme en esta disciplina
+          <a href="contacto.html#formulario" class="mt-6 block rounded-xl bg-club-soft py-2.5 text-center font-display text-base font-extrabold uppercase tracking-wider text-club transition hover:bg-club hover:text-white">
+            ${act.boton}
           </a>
         </article>`
       )
@@ -214,6 +221,19 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       });
+    });
+  }
+
+  // Formulario de contacto: arma el mensaje y abre WhatsApp (no guarda datos)
+  const formConsulta = document.getElementById('form-consulta');
+  if (formConsulta) {
+    formConsulta.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = new FormData(formConsulta);
+      const lineas = [`Hola, soy ${d.get('nombre').trim()}.`, `Consulta: ${d.get('motivo')}.`];
+      if (d.get('mensaje').trim()) lineas.push(d.get('mensaje').trim());
+      const url = `https://wa.me/${formConsulta.dataset.whatsapp}?text=${encodeURIComponent(lineas.join('\n'))}`;
+      window.location.href = url;
     });
   }
 

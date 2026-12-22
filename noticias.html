@@ -14,7 +14,7 @@
       theme: {
         extend: {
           colors: {
-            club: { DEFAULT: '#08543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
+            club: { DEFAULT: '#0B543C', dark: '#042E20', mid: '#127354', accent: '#18A879', soft: '#E7F1ED', bg: '#F4F6F5' }
           },
           fontFamily: {
             display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
@@ -24,6 +24,7 @@
       }
     };
   </script>
+  <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-club-bg text-club-dark font-body overflow-x-hidden antialiased selection:bg-club selection:text-white">
@@ -32,30 +33,8 @@
 
   <!-- Escudo Oficial -->
   <svg width="0" height="0" class="pointer-events-none absolute opacity-0" aria-hidden="true">
-    <defs>
-      <path id="arc-top" d="M 19,50 A 31,31 0 1,1 81,50" />
-      <path id="arc-bottom" d="M 15,50 A 35,35 0 0,0 85,50" />
-    </defs>
     <symbol id="escudo" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
-      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#08543C" stroke-width="3.2" />
-      <circle cx="50" cy="50" r="26.5" fill="none" stroke="#08543C" stroke-width="2.6" />
-      <line x1="5.5" y1="50" x2="23.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <line x1="76.5" y1="50" x2="94.5" y2="50" stroke="#08543C" stroke-width="3" />
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.6">
-        <textPath href="#arc-top" startOffset="50%" text-anchor="middle">CLUB ATLETICO</textPath>
-      </text>
-      <text fill="#08543C" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="800" font-size="7.3" letter-spacing="0.9">
-        <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">VILLA JARDIN DE REYES</textPath>
-      </text>
-      <g transform="translate(50, 51) scale(0.88, 1.32)">
-        <text x="0" y="7.5" text-anchor="middle" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="-0.8" fill="#08543C">CAVJR</text>
-      </g>
-      <g transform="translate(50, 76.5)" fill="#08543C">
-        <circle cx="-1.7" cy="-1.7" r="1.75" /><circle cx="1.7" cy="-1.7" r="1.75" />
-        <circle cx="-1.7" cy="1.7" r="1.75" /><circle cx="1.7" cy="1.7" r="1.75" />
-        <path d="M 0,1.5 L -0.7,4.5 L 0.7,4.5 Z" />
-      </g>
+      <image href="img/escudo.png" width="100" height="100" />
     </symbol>
   </svg>
 
@@ -102,7 +81,7 @@
           Actualidad <span class="text-gradient-sport">CAVJR</span>
         </h1>
         <p class="hero-stagger mt-4 max-w-2xl text-base text-white/85 sm:text-lg">
-          Enterate de las convocatorias, eventos sociales, comunicados de secretaría y toda la actividad en nuestras redes oficiales.
+          Enterate de las convocatorias, eventos sociales, comunicados y toda la actividad en nuestras redes oficiales.
         </p>
       </div>
     </section>
@@ -113,22 +92,22 @@
       <article class="sport-card reveal-up overflow-hidden rounded-3xl bg-white shadow-lg">
         <div class="grid lg:grid-cols-12">
           <div class="lg:col-span-5">
-            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=75" alt="Inscripción deportiva CAVJR" class="h-64 w-full object-cover lg:h-full">
+            <img src="img/escuela-futbol.jpg" alt="Chicos corriendo en la cancha, de espaldas" class="h-64 w-full object-cover lg:h-full">
           </div>
           <div class="flex flex-col justify-center p-7 sm:p-10 lg:col-span-7">
             <div class="flex flex-wrap items-center gap-3">
               <span class="rounded-full bg-club px-3.5 py-1 text-xs font-extrabold uppercase tracking-widest text-white">Destacado</span>
-              <span class="text-xs font-bold uppercase tracking-wider text-club-mid">Temporada 2027</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-mid">Escuela de fútbol</span>
             </div>
             <h2 class="mt-4 font-display text-3xl font-black uppercase leading-tight text-club-dark sm:text-4xl lg:text-5xl">
-              Abierta la inscripción general para todas las disciplinas del club
+              La escuela de fútbol infantil ya es parte del club
             </h2>
             <p class="mt-4 text-base leading-relaxed text-club-dark/80">
-              Convocamos a jugadores, jugadoras y familias de Villa Jardín de Reyes a sumarse a los planteles formativos y competitivos. Podés preinscribirte online y presentar la documentación en secretaría.
+              La Comisión Directiva incorporó la escuela de fútbol a la institución, con la máxima prioridad en el predio. Queremos que el club sea un lugar de contención, encuentro y alegría para los chicos y chicas del barrio y de las zonas aledañas. Entrena de lunes a viernes de 15 a 17 h (horarios sujetos a modificaciones).
             </p>
             <div class="mt-6">
               <a href="contacto.html" class="inline-block rounded-full bg-club px-7 py-3.5 font-display text-lg font-extrabold uppercase tracking-wider text-white transition hover:bg-club-mid">
-                Ir al formulario de inscripción
+                Quiero sumarme
               </a>
             </div>
           </div>
@@ -146,28 +125,64 @@
       <!-- Grilla de Noticias + Widget Facebook -->
       <div class="mt-8 grid gap-8 lg:grid-cols-3">
         <div class="space-y-6 lg:col-span-2">
-          <article data-news-category="institucional" class="sport-card reveal-card rounded-2xl border-l-8 border-club bg-white p-6 shadow-sm">
-            <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club">Institucional</span>
-            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Cuota social al día y nuevos beneficios</h3>
-            <p class="mt-2 leading-relaxed text-club-dark/75">Mantené tu cuota social al día para acceder a descuentos en indumentaria oficial, uso del predio y prioridad en eventos del club. Consultá medios de pago habilitados en secretaría.</p>
-          </article>
-
-          <article data-news-category="comunidad" class="sport-card reveal-card rounded-2xl border-l-8 border-club-mid bg-white p-6 shadow-sm">
-            <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-mid">Comunidad</span>
-            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Jornada de cierre y encuentro familiar</h3>
-            <p class="mt-2 leading-relaxed text-club-dark/75">Preparamos un sábado especial con partidos exhibición de todas las categorías, buffet popular y sorteos para compartir junto a todo el barrio.</p>
+          <article data-news-category="deportes" class="sport-card reveal-card rounded-2xl border-l-8 border-club-dark bg-white p-6 shadow-sm">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-dark">Deportes</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">Enero y febrero de 2027</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Campeonato juvenil de verano</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">El club organiza un campeonato juvenil de fútbol durante enero y la primera parte de febrero: masculino los lunes, miércoles y viernes, y femenino los martes y jueves, siempre de 15 a 19 h. Escribinos para recibir la información de inscripción, categorías y horarios.</p>
           </article>
 
           <article data-news-category="deportes" class="sport-card reveal-card rounded-2xl border-l-8 border-club-dark bg-white p-6 shadow-sm">
-            <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-dark">Deportes</span>
-            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Pruebas de jugadores para Primera y Juveniles</h3>
-            <p class="mt-2 leading-relaxed text-club-dark/75">El cuerpo técnico convoca a jugadores libres y del barrio a sumarse a los entrenamientos semanales. Presentarse con ropa deportiva y certificado médico.</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-dark">Deportes</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">16 y 17 de diciembre de 2026</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Prueba de jugadores para las inferiores</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">El club convocó a pruebas para Sub 13 (2014 y 2015), Sub 15 (2012 y 2013), Sub 17 (2010 y 2011) y Sub 19 (2008 y 2009). Si no pudiste venir y te interesa sumarte, escribinos.</p>
+          </article>
+
+          <article data-news-category="deportes" class="sport-card reveal-card rounded-2xl border-l-8 border-club-dark bg-white p-6 shadow-sm">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-dark">Deportes</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">22 y 23 de noviembre de 2026</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Primera Copa Villa Jardín de Reyes</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">Fútbol infantil en la sede del club, con cuatro categorías: femenino 2013/14, masculino 2014/15, masculino 2016/17 y una especial para 2018 y menores. Gracias a los equipos, las familias y los voluntarios que nos acompañaron.</p>
+            <div class="mt-4 grid grid-cols-2 gap-3">
+              <img src="img/copa-1.jpg" alt="Arquero volando hacia la pelota" loading="lazy" class="aspect-[3/2] w-full rounded-xl object-cover">
+              <img src="img/copa-2.jpg" alt="Dos chicos disputan la pelota" loading="lazy" class="aspect-[3/2] w-full rounded-xl object-cover">
+              <img src="img/copa-3.jpg" alt="Jugadores en la cancha del club" loading="lazy" class="aspect-[3/2] w-full rounded-xl object-cover">
+              <img src="img/copa-4.jpg" alt="Jugadores de espaldas frente al cartel del club" loading="lazy" class="aspect-[3/2] w-full rounded-xl object-cover">
+            </div>
+          </article>
+
+          <article data-news-category="comunidad" class="sport-card reveal-card rounded-2xl border-l-8 border-club-mid bg-white p-6 shadow-sm">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club-mid">Comunidad</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">11 de octubre de 2026</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Convenio con la Fundación Egresar</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">El club y la Fundación Egresar firmaron un convenio marco de cooperación para trabajar juntos en el acompañamiento de la escuela de fútbol y sus familias.</p>
           </article>
 
           <article data-news-category="institucional" class="sport-card reveal-card rounded-2xl border-l-8 border-club bg-white p-6 shadow-sm">
-            <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club">Institucional</span>
-            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Presentación de la nueva identidad visual CAVJR</h3>
-            <p class="mt-2 leading-relaxed text-club-dark/75">Adoptamos nuestra ficha técnica oficial con el escudo circular renovado y los colores verde institucional (#08543C) y blanco puro para toda nuestra indumentaria.</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club">Institucional</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">19 de julio de 2026</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Nueva Comisión Directiva</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">La Asamblea General Ordinaria eligió a las autoridades del club para el período 2026–2028, con José Luis Brun como presidente.</p>
+          </article>
+
+          <article data-news-category="institucional" class="sport-card reveal-card rounded-2xl border-l-8 border-club bg-white p-6 shadow-sm">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-md bg-club-soft px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-widest text-club">Institucional</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-club-dark/60">Identidad visual</span>
+            </div>
+            <h3 class="mt-2 font-display text-2xl font-black uppercase text-club-dark sm:text-3xl">Nuestro escudo y nuestros colores</h3>
+            <p class="mt-2 leading-relaxed text-club-dark/75">El escudo circular con el monograma CAVJR y el trébol de cuatro hojas, en verde institucional (#0B543C) y blanco, es la imagen oficial del club en todas sus comunicaciones.</p>
           </article>
         </div>
 
@@ -189,8 +204,8 @@
                    data-adapt-container-width="true"
                    data-hide-cover="false"
                    data-show-facepile="true">
-                <blockquote cite="https://www.facebook.com/PAGINA-DEL-CLUB" class="fb-xfbml-parse-ignore">
-                  <a href="https://www.facebook.com/PAGINA-DEL-CLUB">Club Atlético Villa Jardín de Reyes en Facebook</a>
+                <blockquote cite="https://www.facebook.com/CLUBVILLAJARDINDEREYES" class="fb-xfbml-parse-ignore">
+                  <a href="https://www.facebook.com/CLUBVILLAJARDINDEREYES">Club Atlético Villa Jardín de Reyes en Facebook</a>
                 </blockquote>
               </div>
             </div>
@@ -218,8 +233,11 @@
         <li><a class="transition hover:text-white" href="contacto.html">Contacto y Sumate</a></li>
       </ul>
       <div class="text-sm leading-relaxed">
-        <p class="font-semibold text-white">Villa Jardín de Reyes, Jujuy</p>
-        <p class="mt-1">Secretaría: Lun a Vie 17:00 a 21:00 h</p>
+        <p class="font-semibold text-white">Av. Jorge Cafrune N° 2399<br>Villa Jardín de Reyes · San Salvador de Jujuy</p>
+        <p class="mt-1">WhatsApp (solo mensajes): <a class="hover:text-white" href="https://wa.me/5493884551471">388 455-1471</a><br>Otro contacto: <a class="hover:text-white" href="tel:+543886084410">388 608-4410</a></p>
+        <p class="mt-1 break-all"><a class="hover:text-white" href="mailto:clubvillajardindereyes.oficial@gmail.com">clubvillajardindereyes.oficial@gmail.com</a></p>
+        <p class="mt-1"><a class="underline underline-offset-4 hover:text-white" href="https://www.facebook.com/CLUBVILLAJARDINDEREYES" target="_blank" rel="noopener">Facebook</a> · <a class="underline underline-offset-4 hover:text-white" href="https://www.instagram.com/clubvillajardindereyes/" target="_blank" rel="noopener">Instagram</a></p>
+        <p class="mt-2 text-xs text-white/60">Personería Jurídica: Decreto N° 4180-G/1992</p>
       </div>
     </div>
     <p class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-white/60 sm:px-6">
@@ -229,7 +247,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="Js/script.js" defer></script>
   <script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v19.0"></script>
 </body>
 </html>
