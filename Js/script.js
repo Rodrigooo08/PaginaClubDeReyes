@@ -359,4 +359,35 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+  // Panel flotante de burbujas (WhatsApp, Instagram, Facebook, TikTok)
+const socialToggle = document.getElementById('social-toggle');
+const socialMenu = document.getElementById('social-menu');
+const socialIcoOpen = document.getElementById('social-ico-open');
+const socialIcoClose = document.getElementById('social-ico-close');
+const socialFab = document.getElementById('social-fab');
+
+if (socialToggle && socialMenu) {
+  const setSocialOpen = (open) => {
+    socialToggle.setAttribute('aria-expanded', String(open));
+    socialMenu.setAttribute('aria-hidden', String(!open));
+    socialMenu.classList.toggle('pointer-events-none', !open);
+    socialMenu.classList.toggle('opacity-0', !open);
+    socialMenu.classList.toggle('translate-y-4', !open);
+    socialIcoOpen?.classList.toggle('hidden', open);
+    socialIcoClose?.classList.toggle('hidden', !open);
+  };
+
+  socialToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = socialToggle.getAttribute('aria-expanded') === 'true';
+    setSocialOpen(!isOpen);
+  });
+
+  // Cierra el panel si el usuario toca afuera
+  document.addEventListener('click', (e) => {
+    if (socialFab && !socialFab.contains(e.target)) {
+      setSocialOpen(false);
+    }
+  });
+}
 });
