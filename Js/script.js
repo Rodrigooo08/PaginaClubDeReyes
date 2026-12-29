@@ -65,8 +65,8 @@ document.addEventListener('DOMContentLoaded', () => {
       titulo: 'Campeonato juvenil de verano',
       filtro: 'campeonatos',
       categoria: 'Enero y febrero de 2027',
-      dias: 'Femenino: mar y jue · Masculino: lun, mié y vie',
-      horario: '15:00 a 19:00 h',
+      dias: 'Viernes, del 8/1 al 5/2',
+      horario: '9:00 a 13:00 h y 15:00 a 19:00 h',
       cupo: 'En organización',
       boton: 'Consultar'
     },
