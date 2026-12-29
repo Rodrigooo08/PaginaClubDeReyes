@@ -359,14 +359,16 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-  // Panel flotante de burbujas (WhatsApp, Instagram, Facebook, TikTok)
+  // Panel flotante de burbujas: hover en PC + tap en celular
 const socialToggle = document.getElementById('social-toggle');
 const socialMenu = document.getElementById('social-menu');
 const socialIcoOpen = document.getElementById('social-ico-open');
 const socialIcoClose = document.getElementById('social-ico-close');
 const socialFab = document.getElementById('social-fab');
 
-if (socialToggle && socialMenu) {
+if (socialToggle && socialMenu && socialFab) {
+  let closeTimer;
+
   const setSocialOpen = (open) => {
     socialToggle.setAttribute('aria-expanded', String(open));
     socialMenu.setAttribute('aria-hidden', String(!open));
@@ -377,17 +379,102 @@ if (socialToggle && socialMenu) {
     socialIcoClose?.classList.toggle('hidden', !open);
   };
 
+  // En PC (dispositivos con mouse): despliega automático al apoyar el cursor
+  const hasHover = window.matchMedia('(hover: hover)').matches;
+  if (hasHover) {
+    socialFab.addEventListener('mouseenter', () => {
+      clearTimeout(closeTimer);
+      setSocialOpen(true);
+    });
+    socialFab.addEventListener('mouseleave', () => {
+      closeTimer = setTimeout(() => setSocialOpen(false), 220);
+    });
+  }
+
+  // En celular (y también si hacen clic en PC): abre o cierra con toque
   socialToggle.addEventListener('click', (e) => {
     e.stopPropagation();
     const isOpen = socialToggle.getAttribute('aria-expanded') === 'true';
     setSocialOpen(!isOpen);
   });
 
-  // Cierra el panel si el usuario toca afuera
+  // Cierra al tocar afuera
   document.addEventListener('click', (e) => {
-    if (socialFab && !socialFab.contains(e.target)) {
+    if (!socialFab.contains(e.target)) {
       setSocialOpen(false);
     }
+  });
+}
+// Asistente Virtual con IA real: Brunito
+const BRUNITO_API_URL = 'https://brunito-cavjr.fines-rodrigoo.workers.dev';
+
+const bToggle = document.getElementById('brunito-toggle');
+const bPanel = document.getElementById('brunito-panel');
+const bClose = document.getElementById('brunito-close');
+const bForm = document.getElementById('brunito-form');
+const bInput = document.getElementById('brunito-input');
+const bMessages = document.getElementById('brunito-messages');
+
+if (bToggle && bPanel && bForm && bInput && bMessages) {
+  const setBrunitoOpen = (open) => {
+    bPanel.classList.toggle('hidden', !open);
+    bPanel.classList.toggle('flex', open);
+    bToggle.setAttribute('aria-expanded', String(open));
+    if (open) bInput.focus();
+  };
+
+  bToggle.addEventListener('click', () => {
+    const isHidden = bPanel.classList.contains('hidden');
+    setBrunitoOpen(isHidden);
+  });
+
+  bClose?.addEventListener('click', () => setBrunitoOpen(false));
+
+  const appendBubble = (text, fromUser = false, isTemp = false) => {
+    const div = document.createElement('div');
+    div.className = fromUser
+      ? 'max-w-[85%] self-end rounded-2xl rounded-tr-sm bg-club p-3 text-white shadow-sm'
+      : 'max-w-[85%] self-start rounded-2xl rounded-tl-sm bg-white p-3 text-club-dark shadow-sm';
+    div.textContent = text;
+    if (isTemp) div.dataset.temp = 'true';
+    bMessages.appendChild(div);
+    bMessages.scrollTop = bMessages.scrollHeight;
+    return div;
+  };
+
+  const enviarConsulta = async (texto) => {
+    const clean = texto.trim();
+    if (!clean) return;
+
+    appendBubble(clean, true);
+    bInput.value = '';
+    const loadingBubble = appendBubble('Brunito está escribiendo...', false, true);
+
+    try {
+      const res = await fetch(BRUNITO_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mensaje: clean })
+      });
+      const data = await res.json();
+      loadingBubble.textContent =
+        data.respuesta || 'No pude responder ahora. Escribinos al WhatsApp 388 455-1471.';
+    } catch {
+      loadingBubble.textContent =
+        'Hubo un problema de conexión. Podés contactarnos directo por WhatsApp al 388 455-1471.';
+    } finally {
+      bMessages.scrollTop = bMessages.scrollHeight;
+    }
+  };
+
+  bForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    enviarConsulta(bInput.value);
+  });
+
+  // Botones de preguntas rápidas
+  document.querySelectorAll('[data-quick]').forEach((btn) => {
+    btn.addEventListener('click', () => enviarConsulta(btn.dataset.quick));
   });
 }
 });
